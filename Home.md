@@ -1,1 +1,2 @@
-Welcome to the Hasoook_NeoForge wiki!
+## 欢迎来到Hasoook Mod的Wiki
+
